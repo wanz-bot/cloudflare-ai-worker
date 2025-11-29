@@ -5,7 +5,7 @@
 {
 	"$schema": "node_modules/wrangler/config-schema.json",
 	"name": "cloudflare-ai-worker",
-	"main": "src/index.ts",
+	"main": "worker.js",
 	"compatibility_date": "2025-11-28",
 	"compatibility_flags": [
 		"global_fetch_strictly_public"
@@ -16,6 +16,9 @@
 	},
 	"observability": {
 		"enabled": true
+	},
+	"ai": {
+		"binding": "AI"
 	}
 	/**
 	 * Smart Placement
